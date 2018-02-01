@@ -2,3 +2,4 @@
 ### Let's get started
 - [Initialize the API](https://github.com/spaf94/SFSQLiteApi/wiki/Initialize-the-API/)
 - [API Log](https://github.com/spaf94/SFSQLiteApi/wiki/API-Log/)
+- [Create Database and Open Connection](https://github.com/spaf94/SFSQLiteApi/wiki/Create-Database-and-Open-Connection/)
