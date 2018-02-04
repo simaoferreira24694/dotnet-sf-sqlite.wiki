@@ -3,3 +3,5 @@ With the last steps, we have a database connection and a data model, so now is p
 `this.DbTest.CreateTable<Author>();`
 
 `this.DbTest.CreateTable<Book>();`
+
+This lines of code will create the tables **Author** and **Book** in the database.
