@@ -2,7 +2,7 @@
 
 To activate the API logs, call the follow code:
 
-`SFSQLite.ActivateLogs();`
+![ActivateLogs](https://github.com/spaf94/SFSQLiteApi/blob/master/Archives/Images/APILog/00_ActivateLogs.PNG)
 
 - With this will be created a folder "**SFSQLiteLogs**" and daily log files with the name "**SFSQLiteLog_yyyyMMdd.log**".
 - Will be logged SQLite queries and possible API exceptions.
@@ -10,4 +10,4 @@ To activate the API logs, call the follow code:
 
 To deactivate the API logs, call the follow code:
 
-`SFSQLite.DeactivateLogs();`
+![DeactivateLogs](https://github.com/spaf94/SFSQLiteApi/blob/master/Archives/Images/APILog/01_DeactivateLogs.PNG)
