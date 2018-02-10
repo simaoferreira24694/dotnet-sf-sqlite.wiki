@@ -6,4 +6,4 @@
 - [Create the Data Model](https://github.com/spaf94/SFSQLiteApi/wiki/Create-the-Data-Model/)
 - [Create Table](https://github.com/spaf94/SFSQLiteApi/wiki/Create-Table/)
 - [Insert Record](https://github.com/spaf94/SFSQLiteApi/wiki/Insert-Record/)
-
+- [Update Record](https://github.com/spaf94/SFSQLiteApi/wiki/Update-Record/)
