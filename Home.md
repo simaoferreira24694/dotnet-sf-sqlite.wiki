@@ -10,3 +10,4 @@
 - [Delete Record](https://github.com/spaf94/SFSQLiteApi/wiki/Delete-Record/)
 - [Get Rows Total](https://github.com/spaf94/SFSQLiteApi/wiki/Get-Rows-Total/)
 - [Select One/All Records](https://github.com/spaf94/SFSQLiteApi/wiki/Select-One-All-Records/)
+- [Get Column Max Value](https://github.com/spaf94/SFSQLiteApi/wiki/Get-Column-Max-Value/)
