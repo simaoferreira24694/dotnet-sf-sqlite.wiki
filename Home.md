@@ -7,3 +7,4 @@
 - [Create Table](https://github.com/spaf94/SFSQLiteApi/wiki/Create-Table/)
 - [Insert Record](https://github.com/spaf94/SFSQLiteApi/wiki/Insert-Record/)
 - [Update Record](https://github.com/spaf94/SFSQLiteApi/wiki/Update-Record/)
+- [Delete Record](https://github.com/spaf94/SFSQLiteApi/wiki/Delete-Record/)
