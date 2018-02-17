@@ -8,3 +8,4 @@
 - [Insert Record](https://github.com/spaf94/SFSQLiteApi/wiki/Insert-Record/)
 - [Update Record](https://github.com/spaf94/SFSQLiteApi/wiki/Update-Record/)
 - [Delete Record](https://github.com/spaf94/SFSQLiteApi/wiki/Delete-Record/)
+- [Get Rows Total](https://github.com/spaf94/SFSQLiteApi/wiki/Get-Rows-Total/)
